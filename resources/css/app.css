@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+/* KTM Brand Tokens */
+:root {
+    --ktm-blue:        #003087;
+    --ktm-blue-dark:   #001f5c;
+    --ktm-blue-light:  #0044b8;
+    --ktm-yellow:      #FFD100;
+    --ktm-yellow-dark: #e0b800;
+    --ktm-black:       #1A1A1A;
+    --ktm-navy:        #0a1628;
+    --ktm-navy-mid:    #0e2040;
+}
